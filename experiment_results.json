@@ -1,0 +1,2378 @@
+[
+  {
+    "strategy": "fixed",
+    "chunk_size": 256,
+    "chunk_overlap": 25,
+    "total_chunks": 1608,
+    "avg_chunk_chars": 207.6,
+    "build_time_s": 48.04,
+    "hit_at_3": 0.3333,
+    "keyword_hit": 0.8667,
+    "mrr": 0.2444,
+    "avg_rrf_score": 0.016305,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          316,
+          318,
+          20
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          20,
+          318,
+          243
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          240,
+          318,
+          156
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          159,
+          318,
+          101
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          76,
+          318,
+          303
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          318,
+          148
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          318,
+          310
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          318,
+          11
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          318,
+          111
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          52,
+          318,
+          76
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          243,
+          318,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          21,
+          318,
+          36
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          243,
+          318,
+          261
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          225,
+          318,
+          156
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          129,
+          318,
+          109
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "chunk_size": 512,
+    "chunk_overlap": 51,
+    "total_chunks": 857,
+    "avg_chunk_chars": 405.1,
+    "build_time_s": 45.98,
+    "hit_at_3": 0.2,
+    "keyword_hit": 0.8,
+    "mrr": 0.2,
+    "avg_rrf_score": 0.016636,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          316,
+          318,
+          301
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          243,
+          318,
+          20
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          255,
+          318,
+          240
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          304,
+          318,
+          159
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          5,
+          318,
+          50
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          318,
+          246
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          318,
+          5
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          318,
+          152
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          104,
+          111,
+          318
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.021265500210172344
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          52,
+          318,
+          78
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          148,
+          318,
+          243
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          21,
+          318,
+          36
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          234,
+          318,
+          261
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          157,
+          318,
+          234
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          147,
+          318,
+          86
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "fixed",
+    "chunk_size": 1024,
+    "chunk_overlap": 102,
+    "total_chunks": 488,
+    "avg_chunk_chars": 710.3,
+    "build_time_s": 40.72,
+    "hit_at_3": 0.4667,
+    "keyword_hit": 0.8667,
+    "mrr": 0.2889,
+    "avg_rrf_score": 0.016305,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          316,
+          318,
+          161
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          249,
+          318,
+          313
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          255,
+          318,
+          58
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          101,
+          318,
+          55
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          29,
+          318,
+          14
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          318,
+          66
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          318,
+          5
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          318,
+          152
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          111,
+          318,
+          10
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          52,
+          318,
+          78
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          243,
+          318,
+          148
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          26,
+          318,
+          15
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          243,
+          318,
+          261
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          157,
+          318,
+          150
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          260,
+          318,
+          145
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "structural",
+    "chunk_size": 256,
+    "chunk_overlap": 25,
+    "total_chunks": 1944,
+    "avg_chunk_chars": 169.9,
+    "build_time_s": 49.89,
+    "hit_at_3": 0.2,
+    "keyword_hit": 0.7333,
+    "mrr": 0.1556,
+    "avg_rrf_score": 0.017319,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          315,
+          317,
+          225
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          236,
+          234,
+          317
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.021265500210172344
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          240,
+          317,
+          255
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          250,
+          317,
+          159
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          13,
+          317,
+          76
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          317,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          5,
+          317,
+          50
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          317,
+          152
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          317,
+          111
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          76,
+          317,
+          77
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          237,
+          234,
+          317
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.026556505501177635
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          36,
+          317,
+          44
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          149,
+          317,
+          244
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          149,
+          317,
+          241
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          3,
+          317,
+          9
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "structural",
+    "chunk_size": 512,
+    "chunk_overlap": 51,
+    "total_chunks": 1233,
+    "avg_chunk_chars": 276.7,
+    "build_time_s": 49.99,
+    "hit_at_3": 0.3333,
+    "keyword_hit": 0.8,
+    "mrr": 0.2889,
+    "avg_rrf_score": 0.017672,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          149,
+          318,
+          293
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          237,
+          313,
+          318
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.026556505501177635
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          240,
+          318,
+          255
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          249,
+          318,
+          203
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          13,
+          318,
+          53
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          318,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          318,
+          16
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          318,
+          249
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          318,
+          111
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          72,
+          318,
+          21
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          237,
+          234,
+          318
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.026556505501177635
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          15,
+          318,
+          21
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          240,
+          318,
+          234
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          241,
+          318,
+          241
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          3,
+          318,
+          9
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "structural",
+    "chunk_size": 1024,
+    "chunk_overlap": 102,
+    "total_chunks": 945,
+    "avg_chunk_chars": 362.3,
+    "build_time_s": 36.73,
+    "hit_at_3": 0.2667,
+    "keyword_hit": 0.7333,
+    "mrr": 0.2222,
+    "avg_rrf_score": 0.017672,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          293,
+          318,
+          307
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          237,
+          313,
+          318
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.026556505501177635
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          240,
+          318,
+          255
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          100,
+          318,
+          158
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          13,
+          318,
+          5
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          318,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          318,
+          5
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          159,
+          318,
+          152
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          318,
+          111
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          72,
+          318,
+          13
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          237,
+          234,
+          318
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.026556505501177635
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          14,
+          318,
+          25
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          240,
+          318,
+          234
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          241,
+          318,
+          150
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          3,
+          318,
+          9
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "parent_child",
+    "chunk_size": 256,
+    "chunk_overlap": 25,
+    "total_chunks": 1594,
+    "avg_chunk_chars": 210.5,
+    "build_time_s": 40.93,
+    "hit_at_3": 0.3333,
+    "keyword_hit": 0.7333,
+    "mrr": 0.3333,
+    "avg_rrf_score": 0.016305,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          315,
+          317,
+          149
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          10,
+          317,
+          20
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          148,
+          317,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          286,
+          317,
+          159
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          13,
+          317,
+          302
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          239,
+          317,
+          239
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          16,
+          317,
+          5
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          152,
+          317,
+          159
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          317,
+          10
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          76,
+          317,
+          72
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          10,
+          317,
+          312
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          15,
+          317,
+          25
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          243,
+          317,
+          248
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          261,
+          317,
+          157
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          82,
+          317,
+          4
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "parent_child",
+    "chunk_size": 512,
+    "chunk_overlap": 51,
+    "total_chunks": 892,
+    "avg_chunk_chars": 400.1,
+    "build_time_s": 44.19,
+    "hit_at_3": 0.2667,
+    "keyword_hit": 0.8667,
+    "mrr": 0.2222,
+    "avg_rrf_score": 0.016647,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          52,
+          -1,
+          150
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          -1,
+          -1,
+          237
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          244,
+          -1,
+          258
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          103,
+          303,
+          -1
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.021433510962860513
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          52,
+          -1,
+          54
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          244,
+          -1,
+          67
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          52,
+          -1,
+          16
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.3333333333333333,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          154,
+          -1,
+          155
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          -1,
+          113
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          53,
+          -1,
+          54
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          237,
+          -1,
+          -1
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          15,
+          -1,
+          21
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          237,
+          -1,
+          237
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          245,
+          -1,
+          161
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          10,
+          -1,
+          84
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  },
+  {
+    "strategy": "parent_child",
+    "chunk_size": 1024,
+    "chunk_overlap": 102,
+    "total_chunks": 451,
+    "avg_chunk_chars": 815.0,
+    "build_time_s": 41.58,
+    "hit_at_3": 0.1333,
+    "keyword_hit": 0.6667,
+    "mrr": 0.1333,
+    "avg_rrf_score": 0.016305,
+    "question_results": [
+      {
+        "id": "Q01",
+        "question": "复星医药2025年归属于上市公司股东的净利润是多少？",
+        "retrieved_pages": [
+          1,
+          -1,
+          151
+        ],
+        "golden_pages": [
+          10,
+          11,
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q02",
+        "question": "2025年营业收入是多少亿元？与上年同期相比变动比例如何？",
+        "retrieved_pages": [
+          267,
+          -1,
+          238
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q03",
+        "question": "2025年研发费用是多少？同比变化情况如何？",
+        "retrieved_pages": [
+          260,
+          -1,
+          60
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q04",
+        "question": "复星医药2025年度现金分红金额是多少，分红比率是多少？",
+        "retrieved_pages": [
+          103,
+          -1,
+          304
+        ],
+        "golden_pages": [
+          101
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q05",
+        "question": "复星医药的主营业务是什么？核心业务板块有哪些？",
+        "retrieved_pages": [
+          50,
+          -1,
+          5
+        ],
+        "golden_pages": [
+          13,
+          14,
+          15,
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q06",
+        "question": "公司2025年销售费用是多少？管理费用是多少？",
+        "retrieved_pages": [
+          246,
+          -1,
+          238
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q07",
+        "question": "复星医药在医药工业百强中排名第几？",
+        "retrieved_pages": [
+          5,
+          -1,
+          27
+        ],
+        "golden_pages": [
+          16
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q08",
+        "question": "公司2025年度经营活动产生的现金流量净额是多少亿元？",
+        "retrieved_pages": [
+          163,
+          -1,
+          164
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q09",
+        "question": "公司聘请的境内会计师事务所是哪家？签字会计师是谁？",
+        "retrieved_pages": [
+          10,
+          -1,
+          113
+        ],
+        "golden_pages": [
+          10
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q10",
+        "question": "复星医药的核心竞争力包括哪几个方面？",
+        "retrieved_pages": [
+          55,
+          -1,
+          79
+        ],
+        "golden_pages": [
+          52,
+          53
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q11",
+        "question": "2025年营业成本是多少？与上年相比有什么变化？",
+        "retrieved_pages": [
+          238,
+          -1,
+          260
+        ],
+        "golden_pages": [
+          54,
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q12",
+        "question": "斯鲁利单抗注射液在欧盟获批的适应症是什么？",
+        "retrieved_pages": [
+          15,
+          -1,
+          21
+        ],
+        "golden_pages": [
+          15
+        ],
+        "hit_at_k": 1.0,
+        "keyword_hit": 1.0,
+        "mrr": 1.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q13",
+        "question": "合并利润表中2025年利润总额是多少？",
+        "retrieved_pages": [
+          248,
+          -1,
+          256
+        ],
+        "golden_pages": [
+          148
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q14",
+        "question": "公司2025年投资收益是多少亿元？同比变化多少？",
+        "retrieved_pages": [
+          315,
+          -1,
+          161
+        ],
+        "golden_pages": [
+          54
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 0.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      },
+      {
+        "id": "Q15",
+        "question": "公司法定代表人是谁？公司注册地址在哪里？",
+        "retrieved_pages": [
+          4,
+          -1,
+          92
+        ],
+        "golden_pages": [
+          9
+        ],
+        "hit_at_k": 0.0,
+        "keyword_hit": 1.0,
+        "mrr": 0.0,
+        "avg_rrf": 0.016305305834655386
+      }
+    ]
+  }
+]
